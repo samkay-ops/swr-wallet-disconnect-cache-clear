@@ -1,0 +1,6 @@
+// WalletContext.tsx
+const handleDisconnect = () => {
+  mutate(() => true, undefined, { revalidate: false }); // clear all SWR cache
+  setWallet(null);
+  // ... other cleanup
+};
